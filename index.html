@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PickPinDrop — Curated Living • Smart Organization • Modern Home Finds</title>
+  <meta name="description" content="Handpicked home organization essentials, clever kitchen gadgets, and minimalist desk setups to simplify everyday living. Aesthetic Japandi & modern Scandinavian curations." />
+  <link rel="canonical" href="https://pickpindrop.com/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Pinterest domain verification placeholder (replace content value with your Pinterest verification code) -->
+  <meta name="p:domain_verify" content="YOUR_PINTEREST_VERIFICATION_CODE_HERE" />
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PickPinDrop" />
+  <meta property="og:title" content="PickPinDrop — Elevate Your Space with Daily Aesthetic Finds" />
+  <meta property="og:description" content="Handpicked home organization essentials, clever kitchen gadgets, and minimalist desk setups to simplify everyday living." />
+  <meta property="og:url" content="https://pickpindrop.com/" />
+  <meta property="og:image" content="https://pickpindrop.com/assets/img/og-default.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PickPinDrop — Curated Living • Smart Organization • Modern Home Finds" />
+  <meta name="twitter:description" content="Handpicked home organization essentials, clever kitchen gadgets, and minimalist desk setups to simplify everyday living." />
+  <meta name="twitter:image" content="https://pickpindrop.com/assets/img/og-default.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN + Shared Config + Custom Styles -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- JSON-LD Rich Schema (WebSite + Organization + ItemList of Seed Guides) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://pickpindrop.com/#organization",
+        "name": "PickPinDrop",
+        "url": "https://pickpindrop.com/",
+        "logo": "https://pickpindrop.com/favicon.svg",
+        "description": "Curated Living • Smart Organization • Modern Home Finds",
+        "email": "contact@pickpindrop.com",
+        "sameAs": [
+          "https://www.pinterest.com/pickpindrop"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://pickpindrop.com/#website",
+        "url": "https://pickpindrop.com/",
+        "name": "PickPinDrop",
+        "publisher": { "@id": "https://pickpindrop.com/#organization" },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "ItemList",
+        "name": "Featured Home Organization & Minimalist Living Guides",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "5 Genius Kitchen Space-Savers Under $30 That Actually Work",
+            "url": "https://pickpindrop.com/articles/kitchen-finds.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The Minimalist Desk Setup: 6 Upgrades for Maximum Productivity & Zero Clutter",
+            "url": "https://pickpindrop.com/articles/desk-setup.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Under-Sink & Small Closet Mastery: 5 Multi-Tier Organizers We Swear By",
+            "url": "https://pickpindrop.com/articles/closet-organization.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="" class="font-sans text-ink antialiased selection:bg-sage-light">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top FTC / Affiliate Micro-Banner -->
+  <div class="border-b border-linen-dark bg-linen/70 px-4 py-2 text-center text-xs text-ink-soft">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-2 gap-y-1">
+      <span class="inline-flex items-center gap-1.5 font-semibold text-ink">
+        <span class="h-1.5 w-1.5 rounded-full bg-sage"></span>
+        Reader-Supported Curations:
+      </span>
+      <span>We may earn a commission from qualifying Amazon &amp; Temu purchases at no extra cost to you.</span>
+      <a href="#affiliate-disclosure" data-modal="disclosure" class="font-semibold text-ink underline decoration-terracotta/60 underline-offset-2 hover:text-terracotta">Full Disclosure</a>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header sticky top-0 z-50 border-b border-linen-dark/80">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+      <!-- Brand Wordmark -->
+      <a href="index.html" class="group flex items-center gap-2.5" aria-label="PickPinDrop Home">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-ink text-cream shadow-xs transition group-hover:bg-sage">
+          <svg class="h-5 w-5 text-terracotta transition group-hover:text-cream" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+        </span>
+        <div>
+          <span class="font-serif text-xl font-bold tracking-tight text-ink">PickPin<span class="text-terracotta">Drop</span></span>
+          <span class="hidden text-[10px] font-medium uppercase tracking-widest text-ink-muted sm:block">Curated Living</span>
+        </div>
+      </a>
+
+      <!-- Primary Desktop Nav -->
+      <nav aria-label="Primary" class="hidden items-center gap-7 lg:flex">
+        <a href="#trending-finds" class="nav-link" aria-current="page">Trending Finds</a>
+        <a href="articles/kitchen-finds.html" class="nav-link">Kitchen</a>
+        <a href="articles/closet-organization.html" class="nav-link">Organization</a>
+        <a href="articles/desk-setup.html" class="nav-link">Workspace</a>
+        <a href="#affiliate-disclosure" data-modal="disclosure" class="nav-link">Disclosure</a>
+      </nav>
+
+      <!-- Header Search + Pinterest CTA -->
+      <div class="flex items-center gap-2.5">
+        <form data-search class="relative hidden sm:block" role="search" aria-label="Search guides and products">
+          <label for="header-search" class="sr-only">Search finds</label>
+          <svg class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+          </svg>
+          <input id="header-search" type="search" autocomplete="off" placeholder="Search kitchen, desk, bins..." aria-expanded="false" class="w-48 rounded-full border border-linen-dark bg-white py-2 pl-9 pr-4 text-xs text-ink placeholder:text-ink-muted focus:w-64 focus:border-ink focus:outline-none transition-all duration-200 md:w-56" />
+          <div data-search-results role="listbox" class="search-results absolute right-0 mt-2 hidden w-80 divide-y divide-linen rounded-2xl border border-linen-dark bg-white shadow-lift"></div>
+        </form>
+
+        <a href="https://www.pinterest.com/pickpindrop" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-1.5 rounded-full bg-linen px-3.5 py-2 text-xs font-semibold text-ink transition hover:bg-linen-dark md:inline-flex" aria-label="Follow PickPinDrop on Pinterest">
+          <svg class="h-3.5 w-3.5 text-[#E60023]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.367 18.592 0 12.017 0z"/>
+          </svg>
+          <span>@pickpindrop</span>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-linen-dark bg-white text-ink lg:hidden" aria-label="Toggle Menu">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden border-t border-linen-dark bg-cream px-4 pb-6 pt-4 lg:hidden">
+      <form data-search class="relative mb-4" role="search">
+        <label for="mobile-search" class="sr-only">Search finds</label>
+        <input id="mobile-search" type="search" autocomplete="off" placeholder="Search guides &amp; products..." class="w-full rounded-xl border border-linen-dark bg-white px-4 py-2.5 text-sm text-ink placeholder:text-ink-muted" />
+        <div data-search-results role="listbox" class="search-results mt-2 hidden divide-y divide-linen rounded-xl border border-linen-dark bg-white shadow-soft"></div>
+      </form>
+      <nav aria-label="Mobile" class="flex flex-col space-y-2 text-sm font-semibold">
+        <a href="#trending-finds" class="rounded-lg px-3 py-2 hover:bg-linen">Trending Finds</a>
+        <a href="articles/kitchen-finds.html" class="rounded-lg px-3 py-2 hover:bg-linen">Kitchen Space-Savers</a>
+        <a href="articles/closet-organization.html" class="rounded-lg px-3 py-2 hover:bg-linen">Under-Sink &amp; Closet Organization</a>
+        <a href="articles/desk-setup.html" class="rounded-lg px-3 py-2 hover:bg-linen">Minimalist Workspace</a>
+        <a href="#affiliate-disclosure" data-modal="disclosure" class="rounded-lg px-3 py-2 text-ink-soft hover:bg-linen">Affiliate Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-linen-dark bg-gradient-to-b from-cream via-cream to-linen/60 pt-8 pb-14 sm:pt-14 sm:pb-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <!-- Editorial Copy -->
+          <div class="lg:col-span-7">
+            <!-- Trust Badge -->
+            <div class="inline-flex items-center gap-2 rounded-full border border-sage/30 bg-sage-light/70 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-sage-dark">
+              <svg class="h-3.5 w-3.5 text-[#E60023]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.367 18.592 0 12.017 0z"/>
+              </svg>
+              <span>Featured on Pinterest • Verified Curations</span>
+            </div>
+
+            <p class="mt-4 text-xs font-bold uppercase tracking-[0.18em] text-terracotta">
+              Curated Living • Smart Organization • Modern Home Finds
+            </p>
+
+            <h1 class="mt-3 font-serif text-4xl font-semibold leading-[1.12] tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]">
+              Elevate Your Space with Daily Aesthetic Finds.
+            </h1>
+
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg">
+              Handpicked home organization essentials, clever kitchen gadgets, and minimalist desk setups to simplify everyday living. Thoughtfully vetted for calm, clutter-free spaces.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="mt-7 flex flex-wrap items-center gap-3.5">
+              <a href="#featured-guides" class="btn btn-amazon">
+                <span>Explore Curated Guides</span>
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+              </a>
+              <a href="#trending-finds" class="btn btn-temu">
+                <span>Browse Trending Finds</span>
+              </a>
+            </div>
+
+            <!-- Quick Category Chips / Filter Bar -->
+            <div class="mt-8 border-t border-linen-dark pt-5">
+              <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar" role="toolbar" aria-label="Filter finds by category">
+                <span class="mr-1 text-xs font-bold uppercase tracking-wider text-ink-muted">Quick Filter:</span>
+                <button type="button" class="chip" data-filter="all" aria-pressed="true">All Curations (16)</button>
+                <button type="button" class="chip" data-filter="kitchen" aria-pressed="false">Kitchen Under $30</button>
+                <button type="button" class="chip" data-filter="organization" aria-pressed="false">Under-Sink &amp; Closet</button>
+                <button type="button" class="chip" data-filter="workspace" aria-pressed="false">Minimalist Workspace</button>
+                <button type="button" class="chip" data-filter="renter" aria-pressed="false">Renter-Friendly</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Visual Showcase -->
+          <div class="lg:col-span-5">
+            <div class="pin-host relative overflow-hidden rounded-3xl border border-linen-dark bg-white p-3 shadow-lift">
+              <div class="relative aspect-[16/10] overflow-hidden rounded-2xl bg-linen">
+                <img src="assets/img/og-default.jpg" alt="Japandi styled oak shelf with ceramic vases, woven seagrass baskets, and linen" width="1200" height="630" class="h-full w-full object-cover" />
+                <button type="button" class="pin-btn" data-pin-media="assets/img/og-default.jpg" data-pin-desc="Elevate Your Space with Daily Aesthetic Finds — Japandi Home Organization &amp; Minimalist Setups">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.367 18.592 0 12.017 0z"/></svg>
+                  <span>Pin It</span>
+                </button>
+                <div class="absolute bottom-3 left-3 flex flex-wrap gap-1.5">
+                  <span class="badge badge-cream">Japandi Aesthetic</span>
+                  <span class="badge badge-sage">2026 Edit</span>
+                </div>
+              </div>
+
+              <!-- Mini Curated Highlights inside Hero Card -->
+              <div class="mt-3 grid grid-cols-3 gap-2.5 text-left">
+                <a href="articles/kitchen-finds.html" class="group rounded-xl bg-cream p-3 transition hover:bg-linen">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-terracotta">Kitchen</span>
+                  <p class="mt-0.5 font-serif text-sm font-semibold text-ink group-hover:underline">5 Space-Savers &lt;$30</p>
+                </a>
+                <a href="articles/desk-setup.html" class="group rounded-xl bg-cream p-3 transition hover:bg-linen">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-sage">Workspace</span>
+                  <p class="mt-0.5 font-serif text-sm font-semibold text-ink group-hover:underline">6 Desk Upgrades</p>
+                </a>
+                <a href="articles/closet-organization.html" class="group rounded-xl bg-cream p-3 transition hover:bg-linen">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-ink-soft">Storage</span>
+                  <p class="mt-0.5 font-serif text-sm font-semibold text-ink group-hover:underline">5 Multi-Tier Bins</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prominent Affiliate Disclosure Box (FTC & Amazon Associates Compliance) -->
+    <section id="affiliate-disclosure" aria-label="Affiliate Disclosure" class="mx-auto max-w-7xl px-4 pt-8 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-linen-dark bg-linen/75 p-4 sm:px-6 sm:py-4">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <p class="text-xs leading-relaxed text-ink-soft">
+            <strong class="font-bold uppercase tracking-wider text-ink">Transparency Notice:</strong>
+            PickPinDrop participates in the Amazon Services LLC Associates Program and affiliate programs with Temu and other platforms. As an Amazon Associate, we earn from qualifying purchases at no additional cost to you.
+          </p>
+          <button type="button" data-modal="disclosure" class="shrink-0 self-start text-xs font-bold text-terracotta underline underline-offset-4 hover:text-terracotta-700 sm:self-center">
+            How We Test &amp; Curate →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Seed Listicle / Roundup Guides -->
+    <section id="featured-guides" class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 border-b border-linen-dark pb-6 sm:flex-row sm:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-sage">In-Depth Buying Guides</span>
+          <h2 class="mt-1 font-serif text-3xl font-semibold text-ink sm:text-4xl">Editorial Roundups &amp; Tested Reviews</h2>
+        </div>
+        <p class="max-w-md text-sm text-ink-soft">
+          Every guide compares build materials, exact dimensions, and side-by-side Amazon vs. Temu availability.
+        </p>
+      </div>
+
+      <div class="mt-8 grid gap-8 lg:grid-cols-3">
+        <!-- Article 1 Card: Kitchen -->
+        <article data-category="kitchen renter" class="product-card group flex flex-col justify-between transition hover:-translate-y-1 hover:shadow-lift">
+          <div>
+            <div class="pin-host relative aspect-[16/10] overflow-hidden bg-linen">
+              <img src="assets/img/og-kitchen.jpg" alt="Minimalist kitchen cabinet and counter organized with 2-tier shelf risers and under-shelf wire baskets" width="1200" height="630" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+              <button type="button" class="pin-btn" data-pin-media="assets/img/og-kitchen.jpg" data-pin-desc="5 Genius Kitchen Space-Savers Under $30 That Actually Work">
+                <span>Pin Guide</span>
+              </button>
+              <div class="absolute left-3 top-3 flex gap-2">
+                <span class="badge badge-amber">Kitchen • 5 Picks</span>
+                <span class="badge badge-cream">Under $30</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-ink-muted">
+                <span>6 min read</span>
+                <span>•</span>
+                <span>Updated for 2026</span>
+              </div>
+              <h3 class="mt-2 font-serif text-2xl font-semibold leading-snug text-ink group-hover:text-terracotta">
+                <a href="articles/kitchen-finds.html">5 Genius Kitchen Space-Savers Under $30 That Actually Work</a>
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-ink-soft">
+                Double your cabinet capacity without drilling a single hole. We tested expandable steel shelf risers, heavy-duty magnetic spice racks, and over-the-sink roll-up drying mats.
+              </p>
+              <ul class="mt-4 space-y-1.5 border-t border-linen pt-4 text-xs text-ink-soft">
+                <li class="flex items-center justify-between"><span>1. Expandable 2-Tier Cabinet Shelf Riser</span><span class="font-semibold text-ink">9.6/10</span></li>
+                <li class="flex items-center justify-between"><span>2. Under-Shelf Hanging Wire Basket (2-Pack)</span><span class="font-semibold text-ink">9.4/10</span></li>
+                <li class="flex items-center justify-between"><span>3. Heavy-Duty Magnetic Fridge Spice Rack</span><span class="font-semibold text-ink">9.5/10</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="border-t border-linen bg-cream/60 px-6 py-4">
+            <a href="articles/kitchen-finds.html" class="flex items-center justify-between text-sm font-bold text-ink group-hover:text-terracotta">
+              <span>Read Full Kitchen Roundup</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 2 Card: Workspace -->
+        <article data-category="workspace" class="product-card group flex flex-col justify-between transition hover:-translate-y-1 hover:shadow-lift">
+          <div>
+            <div class="pin-host relative aspect-[16/10] overflow-hidden bg-linen">
+              <img src="assets/img/og-desk.jpg" alt="Minimalist light oak desk setup with wooden monitor riser, slate felt desk pad, and warm task lamp" width="1200" height="630" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+              <button type="button" class="pin-btn" data-pin-media="assets/img/og-desk.jpg" data-pin-desc="The Minimalist Desk Setup: 6 Upgrades for Maximum Productivity &amp; Zero Clutter">
+                <span>Pin Guide</span>
+              </button>
+              <div class="absolute left-3 top-3 flex gap-2">
+                <span class="badge badge-sage">Workspace • 6 Picks</span>
+                <span class="badge badge-cream">Zero Clutter</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-ink-muted">
+                <span>7 min read</span>
+                <span>•</span>
+                <span>Ergonomic &amp; Clean</span>
+              </div>
+              <h3 class="mt-2 font-serif text-2xl font-semibold leading-snug text-ink group-hover:text-terracotta">
+                <a href="articles/desk-setup.html">The Minimalist Desk Setup: 6 Upgrades for Maximum Productivity &amp; Zero Clutter</a>
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-ink-soft">
+                Eliminate visual noise and dangling cords. From clamp-on under-desk cable trays and solid wood monitor risers to wool-felt desk pads and glare-free LED light bars.
+              </p>
+              <ul class="mt-4 space-y-1.5 border-t border-linen pt-4 text-xs text-ink-soft">
+                <li class="flex items-center justify-between"><span>1. Clamp-On Under-Desk Cable Tray</span><span class="font-semibold text-ink">9.7/10</span></li>
+                <li class="flex items-center justify-between"><span>2. Solid Wood Monitor Riser w/ Cubby</span><span class="font-semibold text-ink">9.5/10</span></li>
+                <li class="flex items-center justify-between"><span>3. Dual-Sided Felt &amp; Vegan Leather Pad</span><span class="font-semibold text-ink">9.3/10</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="border-t border-linen bg-cream/60 px-6 py-4">
+            <a href="articles/desk-setup.html" class="flex items-center justify-between text-sm font-bold text-ink group-hover:text-terracotta">
+              <span>Read Full Desk Setup Guide</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 3 Card: Organization -->
+        <article data-category="organization renter" class="product-card group flex flex-col justify-between transition hover:-translate-y-1 hover:shadow-lift">
+          <div>
+            <div class="pin-host relative aspect-[16/10] overflow-hidden bg-linen">
+              <img src="assets/img/og-closet.jpg" alt="Organized under-sink cabinet and closet with clear acrylic pull-out bins and woven baskets" width="1200" height="630" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+              <button type="button" class="pin-btn" data-pin-media="assets/img/og-closet.jpg" data-pin-desc="Under-Sink &amp; Small Closet Mastery: 5 Multi-Tier Organizers We Swear By">
+                <span>Pin Guide</span>
+              </button>
+              <div class="absolute left-3 top-3 flex gap-2">
+                <span class="badge badge-ink">Organization • 5 Picks</span>
+                <span class="badge badge-cream">Small Space</span>
+              </div>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-ink-muted">
+                <span>6 min read</span>
+                <span>•</span>
+                <span>Plumbing-Clearance Tested</span>
+              </div>
+              <h3 class="mt-2 font-serif text-2xl font-semibold leading-snug text-ink group-hover:text-terracotta">
+                <a href="articles/closet-organization.html">Under-Sink &amp; Small Closet Mastery: 5 Multi-Tier Organizers We Swear By</a>
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-ink-soft">
+                Reclaim awkward cabinets around drain pipes and narrow reach-in closets with L-shaped sliding drawers, stackable acrylic bins, and no-drill tension shelves.
+              </p>
+              <ul class="mt-4 space-y-1.5 border-t border-linen pt-4 text-xs text-ink-soft">
+                <li class="flex items-center justify-between"><span>1. L-Shaped 2-Tier Under-Sink Sliding Drawer</span><span class="font-semibold text-ink">9.7/10</span></li>
+                <li class="flex items-center justify-between"><span>2. Stackable Clear Acrylic Pull-Out Bins</span><span class="font-semibold text-ink">9.5/10</span></li>
+                <li class="flex items-center justify-between"><span>3. No-Drill Expandable Tension Shelf</span><span class="font-semibold text-ink">9.2/10</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="border-t border-linen bg-cream/60 px-6 py-4">
+            <a href="articles/closet-organization.html" class="flex items-center justify-between text-sm font-bold text-ink group-hover:text-terracotta">
+              <span>Read Full Storage Guide</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Trending Pinterest-First Quick-Shop Feed -->
+    <section id="trending-finds" class="border-t border-linen-dark bg-linen/50 py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-terracotta">Pinterest Most-Saved</span>
+            <h2 class="mt-1 font-serif text-3xl font-semibold text-ink sm:text-4xl">Trending Home &amp; Desk Finds</h2>
+          </div>
+          <p class="text-sm text-ink-soft">
+            Direct quick-comparison cards. Click any product for full specs or check live prices on Amazon &amp; Temu.
+          </p>
+        </div>
+
+        <!-- High-Converting Product Grid -->
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Quick Card 1 -->
+          <div data-category="kitchen renter" class="product-card flex flex-col justify-between p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge badge-amber">Editor's #1 Kitchen Pick</span>
+                <span class="text-xs font-bold text-sage">Score: 9.6/10</span>
+              </div>
+              <div class="img-slot mt-3 aspect-[4/3] rounded-xl" data-label="Product Photo Slot • 2-Tier Cabinet Riser"></div>
+              <h3 class="mt-4 font-serif text-lg font-semibold text-ink">
+                <a href="articles/kitchen-finds.html#pick-1" class="hover:text-terracotta">Expandable 2-Tier Cabinet Shelf Riser</a>
+              </h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-ink-soft">
+                Adjusts from 13" to 24" wide in Matte Warm White or Brushed Slate. Holds up to 35 lbs of dinner plates and stoneware bowls without sagging.
+              </p>
+            </div>
+            <div class="mt-5 space-y-2 border-t border-linen pt-4">
+              <a href="https://www.amazon.com/s?k=expandable+metal+cabinet+shelf+organizer+stackable&tag=pickpindrop-20" data-aff="amazon" data-product="Expandable 2-Tier Cabinet Shelf Riser" class="btn btn-amazon w-full text-xs">
+                <span>Check Price on Amazon</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.temu.com/search_result.html?search_key=expandable%20cabinet%20shelf%20organizer%20rack" data-aff="temu" data-product="Expandable 2-Tier Cabinet Shelf Riser" class="btn btn-temu w-full text-xs">
+                <span>Find on Temu</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Card 2 -->
+          <div data-category="workspace renter" class="product-card flex flex-col justify-between p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge badge-sage">No-Drill Desk Essential</span>
+                <span class="text-xs font-bold text-sage">Score: 9.7/10</span>
+              </div>
+              <div class="img-slot mt-3 aspect-[4/3] rounded-xl" data-label="Product Photo Slot • Clamp Cable Tray"></div>
+              <h3 class="mt-4 font-serif text-lg font-semibold text-ink">
+                <a href="articles/desk-setup.html#pick-1" class="hover:text-terracotta">Clamp-On Under-Desk Cable Management Tray</a>
+              </h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-ink-soft">
+                Padded C-clamps attach in 60 seconds without screws. Conceals bulky surge protectors and MacBook bricks completely out of sight.
+              </p>
+            </div>
+            <div class="mt-5 space-y-2 border-t border-linen pt-4">
+              <a href="https://www.amazon.com/s?k=no+drill+under+desk+cable+management+tray+clamp&tag=pickpindrop-20" data-aff="amazon" data-product="Clamp-On Under-Desk Cable Management Tray" class="btn btn-amazon w-full text-xs">
+                <span>Check Price on Amazon</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.temu.com/search_result.html?search_key=under%20desk%20cable%20management%20tray%20no%20drill" data-aff="temu" data-product="Clamp-On Under-Desk Cable Management Tray" class="btn btn-temu w-full text-xs">
+                <span>Find on Temu</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Card 3 -->
+          <div data-category="organization renter" class="product-card flex flex-col justify-between p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge badge-ink">Under-Sink Hero</span>
+                <span class="text-xs font-bold text-sage">Score: 9.7/10</span>
+              </div>
+              <div class="img-slot mt-3 aspect-[4/3] rounded-xl" data-label="Product Photo Slot • L-Shaped Sink Drawer"></div>
+              <h3 class="mt-4 font-serif text-lg font-semibold text-ink">
+                <a href="articles/closet-organization.html#pick-1" class="hover:text-terracotta">2-Tier L-Shaped Sliding Under-Sink Organizer</a>
+              </h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-ink-soft">
+                Narrow top tier clears garbage disposals and P-trap plumbing while the deep bottom slide-out drawer fits tall 32 oz spray bottles.
+              </p>
+            </div>
+            <div class="mt-5 space-y-2 border-t border-linen pt-4">
+              <a href="https://www.amazon.com/s?k=2+tier+under+sink+organizer+sliding+drawer+L+shaped&tag=pickpindrop-20" data-aff="amazon" data-product="2-Tier L-Shaped Sliding Under-Sink Organizer" class="btn btn-amazon w-full text-xs">
+                <span>Check Price on Amazon</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.temu.com/search_result.html?search_key=2%20tier%20under%20sink%20sliding%20organizer" data-aff="temu" data-product="2-Tier L-Shaped Sliding Under-Sink Organizer" class="btn btn-temu w-full text-xs">
+                <span>Find on Temu</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Card 4 -->
+          <div data-category="kitchen renter" class="product-card flex flex-col justify-between p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge badge-amber">Small Counter Saver</span>
+                <span class="text-xs font-bold text-sage">Score: 9.5/10</span>
+              </div>
+              <div class="img-slot mt-3 aspect-[4/3] rounded-xl" data-label="Product Photo Slot • Magnetic Spice Rack"></div>
+              <h3 class="mt-4 font-serif text-lg font-semibold text-ink">
+                <a href="articles/kitchen-finds.html#pick-3" class="hover:text-terracotta">Heavy-Duty Magnetic Fridge Spice Rack (Set of 4)</a>
+              </h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-ink-soft">
+                Full-back neodymium magnet holds 8 lbs per shelf on the side of your fridge. Frees up an entire kitchen drawer or cabinet shelf instantly.
+              </p>
+            </div>
+            <div class="mt-5 space-y-2 border-t border-linen pt-4">
+              <a href="https://www.amazon.com/s?k=magnetic+spice+rack+for+refrigerator+set+of+4&tag=pickpindrop-20" data-aff="amazon" data-product="Heavy-Duty Magnetic Fridge Spice Rack" class="btn btn-amazon w-full text-xs">
+                <span>Check Price on Amazon</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.temu.com/search_result.html?search_key=magnetic%20fridge%20spice%20rack%20organizer" data-aff="temu" data-product="Heavy-Duty Magnetic Fridge Spice Rack" class="btn btn-temu w-full text-xs">
+                <span>Find on Temu</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Card 5 -->
+          <div data-category="workspace" class="product-card flex flex-col justify-between p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge badge-sage">Ergonomic Japandi</span>
+                <span class="text-xs font-bold text-sage">Score: 9.5/10</span>
+              </div>
+              <div class="img-slot mt-3 aspect-[4/3] rounded-xl" data-label="Product Photo Slot • Oak Monitor Riser"></div>
+              <h3 class="mt-4 font-serif text-lg font-semibold text-ink">
+                <a href="articles/desk-setup.html#pick-2" class="hover:text-terracotta">Solid Wood Monitor Riser with Storage Shelf</a>
+              </h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-ink-soft">
+                Raises your display 4.3" to eye level while stowing your mechanical keyboard, notebook, and audio interface cleanly underneath.
+              </p>
+            </div>
+            <div class="mt-5 space-y-2 border-t border-linen pt-4">
+              <a href="https://www.amazon.com/s?k=wood+monitor+stand+riser+with+storage+desk+organizer&tag=pickpindrop-20" data-aff="amazon" data-product="Solid Wood Monitor Riser with Storage Shelf" class="btn btn-amazon w-full text-xs">
+                <span>Check Price on Amazon</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.temu.com/search_result.html?search_key=wooden%20monitor%20stand%20riser%20desk%20shelf" data-aff="temu" data-product="Solid Wood Monitor Riser with Storage Shelf" class="btn btn-temu w-full text-xs">
+                <span>Find on Temu</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Card 6 -->
+          <div data-category="organization" class="product-card flex flex-col justify-between p-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="badge badge-ink">Modular Visibility</span>
+                <span class="text-xs font-bold text-sage">Score: 9.5/10</span>
+              </div>
+              <div class="img-slot mt-3 aspect-[4/3] rounded-xl" data-label="Product Photo Slot • Clear Acrylic Bins"></div>
+              <h3 class="mt-4 font-serif text-lg font-semibold text-ink">
+                <a href="articles/closet-organization.html#pick-2" class="hover:text-terracotta">Stackable Clear Acrylic Pull-Out Drawer Bins</a>
+              </h3>
+              <p class="mt-1.5 text-xs leading-relaxed text-ink-soft">
+                Crystal-clear BPA-free PET drawers with built-in slide rails so you can access items on the bottom of a stack without unstacking.
+              </p>
+            </div>
+            <div class="mt-5 space-y-2 border-t border-linen pt-4">
+              <a href="https://www.amazon.com/s?k=clear+acrylic+stackable+pull+out+cabinet+drawer+bins&tag=pickpindrop-20" data-aff="amazon" data-product="Stackable Clear Acrylic Pull-Out Drawer Bins" class="btn btn-amazon w-full text-xs">
+                <span>Check Price on Amazon</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.temu.com/search_result.html?search_key=clear%20stackable%20pull%20out%20drawer%20organizer%20bins" data-aff="temu" data-product="Stackable Clear Acrylic Pull-Out Drawer Bins" class="btn btn-temu w-full text-xs">
+                <span>Find on Temu</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Standards / Why Readers Trust PickPinDrop -->
+    <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-linen-dark bg-white p-8 sm:p-10">
+        <div class="grid gap-8 md:grid-cols-3">
+          <div>
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-sage-light text-sage-dark font-bold">01</span>
+            <h3 class="mt-4 font-serif text-xl font-semibold text-ink">Form Meets Function</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-soft">
+              We skip loud colors and flimsy plastic in favor of warm oak, matte powder-coated steel, natural linen, and crystal-clear acrylic that elevate your room.
+            </p>
+          </div>
+          <div>
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-terracotta-light text-terracotta font-bold">02</span>
+            <h3 class="mt-4 font-serif text-xl font-semibold text-ink">Real-World Dimensions</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-soft">
+              Before any organizer makes our list, we verify standard US apartment cabinet depths (10.5"–12"), P-trap clearances, and weight tolerances.
+            </p>
+          </div>
+          <div>
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-light text-ink font-bold">03</span>
+            <h3 class="mt-4 font-serif text-xl font-semibold text-ink">Dual-Merchant Price Check</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-soft">
+              Every product card includes direct links to both <strong>Amazon</strong> (for fast Prime delivery) and <strong>Temu</strong> (for budget bundle deals).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Footer (MANDATORY Amazon Associates & FTC Compliance) -->
+  <footer class="border-t border-linen-dark bg-ink text-cream">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <!-- Prominent Footer Disclosure Box -->
+      <div class="rounded-2xl border border-slate-700 bg-slate-800/80 p-5 sm:p-6">
+        <p class="text-xs font-bold uppercase tracking-widest text-amber">Affiliate &amp; FTC Disclosure</p>
+        <p class="mt-2 text-sm leading-relaxed text-slate-200">
+          PickPinDrop participates in the Amazon Services LLC Associates Program and affiliate programs with Temu and other platforms. As an Amazon Associate, we earn from qualifying purchases at no additional cost to you.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-8 border-b border-slate-800 pb-10 md:grid-cols-4">
+        <div class="md:col-span-2">
+          <a href="index.html" class="font-serif text-2xl font-bold tracking-tight text-cream">
+            PickPin<span class="text-terracotta">Drop</span>
+          </a>
+          <p class="mt-2 text-xs font-semibold uppercase tracking-widest text-slate-400">
+            Curated Living • Smart Organization • Modern Home Finds
+          </p>
+          <p class="mt-3 max-w-md text-sm text-slate-300">
+            Independent curations helping you organize small kitchens, under-sink cabinets, and minimalist workspaces without sacrificing warmth or style.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Curated Guides</h3>
+          <ul class="mt-3 space-y-2.5 text-sm text-slate-300">
+            <li><a href="articles/kitchen-finds.html" class="hover:text-white">5 Kitchen Space-Savers Under $30</a></li>
+            <li><a href="articles/desk-setup.html" class="hover:text-white">The Minimalist Desk Setup (6 Upgrades)</a></li>
+            <li><a href="articles/closet-organization.html" class="hover:text-white">Under-Sink &amp; Small Closet Mastery</a></li>
+            <li><a href="#trending-finds" class="hover:text-white">Trending Pinterest Finds</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Legal &amp; Connect</h3>
+          <ul class="mt-3 space-y-2.5 text-sm text-slate-300">
+            <li><a href="#privacy" data-modal="privacy" class="hover:text-white">Privacy Policy</a></li>
+            <li><a href="#terms" data-modal="terms" class="hover:text-white">Terms of Service</a></li>
+            <li><a href="#affiliate-disclosure" data-modal="disclosure" class="hover:text-white">Affiliate Disclosure</a></li>
+            <li><a href="mailto:contact@pickpindrop.com" class="hover:text-white">contact@pickpindrop.com</a></li>
+            <li>
+              <a href="https://www.pinterest.com/pickpindrop" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-amber hover:underline">
+                <span>Pinterest (@pickpindrop)</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col items-center justify-between gap-4 text-xs text-slate-400 sm:flex-row">
+        <p>© <span data-year>2026</span> PickPinDrop (pickpindrop.com). All rights reserved.</p>
+        <p>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
