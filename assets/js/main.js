@@ -278,7 +278,7 @@
   var LEGAL_CONTENT = {
     disclosure: {
       title: 'Affiliate Disclosure & Editorial Policy',
-      body: '<p class="font-medium text-ink"><strong>Disclosure:</strong> PickPinDrop is reader-supported. As an Amazon Associate and Temu Affiliate partner, we earn from qualifying purchases at no extra cost to you.</p>' +
+      body: '<p class="font-medium text-ink"><strong>Disclosure:</strong> PickPinDrop is reader-supported. As an Amazon Associate I earn from qualifying purchases. We may also participate in other affiliate programs (such as Temu) and earn commissions at no extra cost to you.</p>' +
         '<p class="mt-3">Every product featured on PickPinDrop is independently researched and evaluated for durability, spatial efficiency, and aesthetic appeal by our editorial team. Compensation from affiliate partners never dictates which products we recommend or how we rate them.</p>' +
         '<p class="mt-3">Prices, availability, and ratings are subject to change at any time on the merchant platform (Amazon.com, Temu.com, etc.). Always click through to the merchant to verify current live pricing.</p>'
     },
