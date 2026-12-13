@@ -29,14 +29,24 @@
   var ROOT = document.body.getAttribute('data-root') || '';
 
   function normaliseAffiliateLinks() {
+    var hasTemu = Boolean(CONFIG.temuParams && CONFIG.temuParams.trim());
+
+    document.querySelectorAll('[data-cta-grid]').forEach(function (grid) {
+      grid.classList.toggle('sm:grid-cols-2', hasTemu);
+    });
+
     document.querySelectorAll('a[data-aff]').forEach(function (a) {
+      var type = a.getAttribute('data-aff');
+      if (type === 'temu') {
+        a.classList.toggle('hidden', !hasTemu);
+      }
+
       try {
         var url = new URL(a.href);
-        var type = a.getAttribute('data-aff');
         if (type === 'amazon' && CONFIG.amazonTag) {
           url.searchParams.set('tag', CONFIG.amazonTag);
         }
-        if (type === 'temu' && CONFIG.temuParams) {
+        if (type === 'temu' && hasTemu) {
           new URLSearchParams(CONFIG.temuParams).forEach(function (v, k) { url.searchParams.set(k, v); });
         }
         a.href = url.toString();
