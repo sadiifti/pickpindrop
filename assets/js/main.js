@@ -268,9 +268,9 @@
   var LEGAL_CONTENT = {
     disclosure: {
       title: 'Affiliate Disclosure & Editorial Policy',
-      body: '<p class="font-medium text-ink">PickPinDrop participates in the Amazon Services LLC Associates Program and affiliate programs with Temu and other platforms. As an Amazon Associate, we earn from qualifying purchases at no additional cost to you.</p>' +
-        '<p class="mt-3">Every product featured on PickPinDrop is independently researched, evaluated for durability, spatial efficiency, and aesthetic appeal by our editorial team. Compensation from affiliate partners never dictates which products we recommend or how we rate them.</p>' +
-        '<p class="mt-3">Prices, availability, and ratings cited in our guides are accurate at the time of publication and are subject to change on the merchant platform (Amazon.com, Temu.com, etc.).</p>'
+      body: '<p class="font-medium text-ink"><strong>Disclosure:</strong> PickPinDrop is reader-supported. As an Amazon Associate and Temu Affiliate partner, we earn from qualifying purchases at no extra cost to you.</p>' +
+        '<p class="mt-3">Every product featured on PickPinDrop is independently researched and evaluated for durability, spatial efficiency, and aesthetic appeal by our editorial team. Compensation from affiliate partners never dictates which products we recommend or how we rate them.</p>' +
+        '<p class="mt-3">Prices, availability, and ratings are subject to change at any time on the merchant platform (Amazon.com, Temu.com, etc.). Always click through to the merchant to verify current live pricing.</p>'
     },
     privacy: {
       title: 'Privacy Policy',
@@ -291,7 +291,7 @@
   function initLegalModals() {
     var dialog = document.createElement('dialog');
     dialog.id = 'legal-dialog';
-    dialog.className = 'w-[92vw] max-w-xl rounded-2xl border border-linen-dark bg-cream p-0 text-ink shadow-lift backdrop:bg-ink/50 backdrop:backdrop-blur-xs';
+    dialog.className = 'w-[92vw] max-w-xl rounded-2xl border border-linen-dark bg-cream p-0 text-ink shadow-lift backdrop:bg-ink/50 backdrop:backdrop-blur-sm';
     dialog.innerHTML =
       '<div class="flex items-center justify-between border-b border-linen-dark px-6 py-4">' +
         '<h3 id="legal-dialog-title" class="font-serif text-xl font-semibold text-ink"></h3>' +
